@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a5c"/>
+      <stop offset="60%" stop-color="#2d5a7b"/>
+      <stop offset="100%" stop-color="#3d7a5a"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5cb85c"/>
+      <stop offset="100%" stop-color="#3d8b3d"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c0392b"/>
+      <stop offset="100%" stop-color="#e74c3c"/>
+    </linearGradient>
+    <radialGradient id="spotlight" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <rect y="200" width="600" height="200" fill="url(#field)"/>
+
+  <!-- Stadium lights -->
+  <rect x="0" y="0" width="600" height="200" fill="url(#spotlight)"/>
+  <g fill="#f0c96a" filter="url(#glow)" opacity="0.9">
+    <circle cx="80" cy="30" r="8"/>
+    <circle cx="520" cy="30" r="8"/>
+  </g>
+  <line x1="80" y1="38" x2="80" y2="80" stroke="#aaa" stroke-width="2" opacity="0.5"/>
+  <line x1="520" y1="38" x2="520" y2="80" stroke="#aaa" stroke-width="2" opacity="0.5"/>
+
+  <!-- Track lanes -->
+  <ellipse cx="300" cy="320" rx="280" ry="80" fill="none" stroke="url(#track)" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="300" cy="320" rx="220" ry="62" fill="none" stroke="#fff" stroke-width="2" opacity="0.25"/>
+  <ellipse cx="300" cy="320" rx="160" ry="45" fill="none" stroke="#fff" stroke-width="2" opacity="0.2"/>
+
+  <!-- Soccer field markings -->
+  <line x1="0" y1="200" x2="600" y2="200" stroke="#fff" stroke-width="2" opacity="0.4"/>
+  <circle cx="300" cy="280" r="50" fill="none" stroke="#fff" stroke-width="2" opacity="0.35"/>
+  <line x1="300" y1="200" x2="300" y2="400" stroke="#fff" stroke-width="2" opacity="0.3"/>
+
+  <!-- Running athlete silhouette -->
+  <g transform="translate(280, 240)" opacity="0.95">
+    <ellipse cx="25" cy="15" rx="12" ry="14" fill="#143d32"/>
+    <path d="M15 28 Q25 20 35 28 L40 55 Q30 50 20 55 Z" fill="#1a4d3e"/>
+    <path d="M20 55 L10 85 L25 80 L30 55" fill="#143d32"/>
+    <path d="M35 55 L50 70 L45 85 L30 55" fill="#d4a03a"/>
+    <path d="M30 30 L45 20 L55 35" stroke="#d4a03a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M15 35 L5 25" stroke="#1a4d3e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Soccer ball -->
+  <g transform="translate(420, 310)">
+    <circle r="22" fill="#fff" stroke="#143d32" stroke-width="1.5"/>
+    <path d="M0,-22 L8,-8 L0,8 L-8,-8 Z" fill="#143d32" opacity="0.7"/>
+    <path d="M8,-8 L22,0 L8,8 L0,8 Z" fill="#143d32" opacity="0.5"/>
+    <path d="M-8,-8 L0,8 L-8,22 L-22,0 Z" fill="#143d32" opacity="0.5"/>
+  </g>
+
+  <!-- Scoreboard -->
+  <rect x="220" y="50" width="160" height="50" rx="6" fill="#143d32" stroke="#d4a03a" stroke-width="2"/>
+  <text x="300" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#f0c96a">TITANS</text>
+
+  <!-- Motion lines -->
+  <line x1="200" y1="260" x2="240" y2="255" stroke="#fff" stroke-width="2" opacity="0.3" stroke-linecap="round"/>
+  <line x1="195" y1="275" x2="235" y2="270" stroke="#fff" stroke-width="2" opacity="0.2" stroke-linecap="round"/>
+
+  <text x="300" y="385" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#fff" letter-spacing="3">TITAN ATHLETICS</text>
+</svg>

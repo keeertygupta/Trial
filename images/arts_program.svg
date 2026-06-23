@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c1810"/>
+      <stop offset="40%" stop-color="#4a2c1a"/>
+      <stop offset="100%" stop-color="#1a4d3e"/>
+    </linearGradient>
+    <linearGradient id="splash1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e74c3c"/>
+      <stop offset="100%" stop-color="#c0392b"/>
+    </linearGradient>
+    <linearGradient id="splash2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3498db"/>
+      <stop offset="100%" stop-color="#2980b9"/>
+    </linearGradient>
+    <linearGradient id="splash3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1c40f"/>
+      <stop offset="100%" stop-color="#e67e22"/>
+    </linearGradient>
+    <linearGradient id="splash4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9b59b6"/>
+      <stop offset="100%" stop-color="#8e44ad"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+
+  <!-- Paint splashes (background) -->
+  <ellipse cx="120" cy="280" rx="90" ry="70" fill="url(#splash1)" opacity="0.35" filter="url(#blur)"/>
+  <ellipse cx="480" cy="120" rx="80" ry="60" fill="url(#splash2)" opacity="0.3" filter="url(#blur)"/>
+  <ellipse cx="350" cy="320" rx="70" ry="55" fill="url(#splash3)" opacity="0.35" filter="url(#blur)"/>
+  <ellipse cx="500" cy="280" rx="60" ry="50" fill="url(#splash4)" opacity="0.3" filter="url(#blur)"/>
+
+  <!-- Easel -->
+  <g transform="translate(200, 80)">
+    <line x1="60" y1="200" x2="30" y2="280" stroke="#8b7355" stroke-width="4"/>
+    <line x1="60" y1="200" x2="110" y2="280" stroke="#8b7355" stroke-width="4"/>
+    <line x1="30" y1="280" x2="110" y2="280" stroke="#8b7355" stroke-width="3"/>
+    <rect x="20" y="60" width="80" height="140" rx="4" fill="#fdf6e8" stroke="#d4c4a8" stroke-width="2"/>
+    <!-- Canvas painting -->
+    <ellipse cx="60" cy="100" rx="28" ry="22" fill="url(#splash1)" opacity="0.85"/>
+    <ellipse cx="45" cy="130" rx="20" ry="18" fill="url(#splash2)" opacity="0.8"/>
+    <ellipse cx="75" cy="125" rx="18" ry="20" fill="url(#splash3)" opacity="0.75"/>
+    <path d="M30 160 Q60 140 90 165" stroke="url(#splash4)" stroke-width="6" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- Paint palette -->
+  <g transform="translate(420, 220)">
+    <ellipse cx="50" cy="40" rx="55" ry="45" fill="#2a1810" stroke="#d4a03a" stroke-width="2"/>
+    <circle cx="30" cy="30" r="10" fill="#e74c3c"/>
+    <circle cx="55" cy="22" r="9" fill="#3498db"/>
+    <circle cx="72" cy="38" r="9" fill="#f1c40f"/>
+    <circle cx="45" cy="50" r="8" fill="#9b59b6"/>
+    <circle cx="62" cy="55" r="7" fill="#2ecc71"/>
+    <circle cx="50" cy="40" r="12" fill="#fdf6e8"/>
+  </g>
+
+  <!-- Musical notes -->
+  <g fill="#f0c96a" opacity="0.85">
+    <ellipse cx="90" cy="100" rx="8" ry="6" transform="rotate(-20 90 100)"/>
+    <line x1="98" y1="100" x2="98" y2="60" stroke="#f0c96a" stroke-width="3"/>
+    <ellipse cx="130" cy="75" rx="7" ry="5" transform="rotate(-15 130 75)"/>
+    <line x1="137" y1="75" x2="137" y2="45" stroke="#f0c96a" stroke-width="2.5"/>
+    <path d="M98 60 Q120 50 137 45" stroke="#f0c96a" stroke-width="2.5" fill="none"/>
+  </g>
+
+  <!-- Theater masks hint -->
+  <g transform="translate(480, 60)" opacity="0.7">
+    <ellipse cx="30" cy="35" rx="28" ry="32" fill="#fdf6e8" stroke="#d4a03a" stroke-width="1.5"/>
+    <ellipse cx="22" cy="30" rx="5" ry="7" fill="#2c1810"/>
+    <ellipse cx="38" cy="30" rx="5" ry="7" fill="#2c1810"/>
+    <path d="M18 48 Q30 58 42 48" stroke="#2c1810" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Brush strokes accent -->
+  <path d="M0 380 Q150 350 300 370 T600 360" stroke="#d4a03a" stroke-width="3" fill="none" opacity="0.4"/>
+
+  <text x="300" y="385" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#f0c96a" letter-spacing="2">VISUAL &amp; PERFORMING ARTS</text>
+</svg>
